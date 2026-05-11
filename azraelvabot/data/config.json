@@ -1,0 +1,70 @@
+{
+  "telegram_bot_token": "8258912074:AAF3QwyBUmSc6aVJkKOVgANPSXLKshXK630",
+  "google_sheet_id": "1-ZdkmwmNcvemHzUXhfpPcVbBNOGx4kJeGNg_h7nBdcM",
+  "groq_api_key": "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",
+  "available_jobs": [
+    {
+      "title": "Reddit VA",
+      "slug": "reddit-va",
+      "description": "Virtual Assistant for Reddit management",
+      "requirements": [
+        "2+ years experience managing Reddit communities",
+        "Strong understanding of Reddit culture and etiquette",
+        "Experience with Reddit moderation tools",
+        "Excellent written communication skills",
+        "Ability to engage authentically with community members",
+        "Knowledge of Reddit advertising and promotion strategies"
+      ]
+    },
+    {
+      "title": "Twitter VA",
+      "slug": "twitter-va",
+      "description": "Virtual Assistant for Twitter management",
+      "requirements": [
+        "2+ years experience managing Twitter accounts",
+        "Proven track record of growing Twitter engagement",
+        "Understanding of Twitter algorithms and best practices",
+        "Experience with Twitter analytics and scheduling tools",
+        "Strong copywriting skills for tweets and threads",
+        "Knowledge of current Twitter trends and viral content"
+      ]
+    },
+    {
+      "title": "Instagram VA",
+      "slug": "instagram-va",
+      "description": "Virtual Assistant for Instagram management",
+      "requirements": [
+        "2+ years experience managing Instagram accounts",
+        "Strong visual content creation and curation skills",
+        "Experience with Instagram Stories, Reels, and IGTV",
+        "Knowledge of Instagram growth strategies and hashtags",
+        "Familiarity with Instagram analytics and insights",
+        "Understanding of influencer marketing and collaborations"
+      ]
+    },
+    {
+      "title": "Test",
+      "slug": "Test",
+      "description": "Test position at Azrael MGMT",
+      "requirements": [
+        "2+ years of relevant experience",
+        "Strong communication skills",
+        "Proven track record in similar roles"
+      ]
+    }
+  ],
+  "interview_questions": [
+    "What is your full name?",
+    "What is your email address?",
+    "What is your country and timezone?",
+    "Which role are you applying for?",
+    "How many years of experience do you have in this role?",
+    "Please provide your portfolio link or upload your CV",
+    "When are you available for a Zoom call?",
+    "Please upload proof of your previous work (file or image)",
+    "How many hours per week can you commit?",
+    "Please upload a screenshot of your references (optional)",
+    "How many years of direct, active experience do you have performing this role end-to-end?",
+    "At what point did growth start to slow or break, what metric showed it first, and what did you change to stabilize it?"
+  ]
+}
